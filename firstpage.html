@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>My Book Website</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0; padding: 0;
+      background: #f9f9f9;
+    }
+    header {
+      background: #333; color: #fff;
+      padding: 15px; text-align: center;
+    }
+    nav {
+      background: #555; padding: 10px;
+      text-align: center;
+    }
+    nav a {
+      color: #fff; margin: 0 10px;
+      text-decoration: none;
+    }
+    .container {
+      display: flex; flex-wrap: wrap;
+      padding: 20px; justify-content: center;
+    }
+    .book-card {
+      background: #fff; border: 1px solid #ddd;
+      border-radius: 5px; width: 200px;
+      margin: 10px; padding: 15px;
+      text-align: center;
+    }
+    .book-card img {
+      width: 100%; height: auto;
+      border-radius: 5px;
+    }
+    footer {
+      background: #333; color: #fff;
+      text-align: center; padding: 10px;
+      position: fixed; bottom: 0; width: 100%;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>📚 My Book Collection</h1>
+  </header>
+  <nav>
+    <a href="#">Home</a>
+    <a href="#">Books</a>
+    <a href="#">About</a>
+    <a href="#">Contact</a>
+  </nav>
+  <div class="container">
+    <div class="book-card">
+      <img src="book1.jpg" alt="Book 1">
+      <h3>Book Title 1</h3>
+      <p>Author Name</p>
+    </div>
+    <div class="book-card">
+      <img src="book2.jpg" alt="Book 2">
+      <h3>Book Title 2</h3>
+      <p>Author Name</p>
+    </div>
+    <!-- Add more book cards here -->
+  </div>
+  <footer>
+    <p>&copy; 2026 My Book Website</p>
+  </footer>
+</body>
+</html>
